@@ -4,15 +4,6 @@ A simple 3D game developed in Unity as part of the official Unity Learn *Roll-a-
 
 > This project is intended for learning purposes and serves as part of my Unity development portfolio.
 
----
-
-## Preview
-
-> Add screenshots or gameplay GIF here.
-
-![Gameplay](images/gameplay.gif)
-
----
 
 ## Features
 
@@ -23,7 +14,6 @@ A simple 3D game developed in Unity as part of the official Unity Learn *Roll-a-
 - Camera follow system
 - Basic UI implementation
 
----
 
 ## Tech Stack
 
@@ -32,7 +22,6 @@ A simple 3D game developed in Unity as part of the official Unity Learn *Roll-a-
 - ShaderLab
 - HLSL
 
----
 
 ## Project Structure
 
@@ -64,7 +53,6 @@ git clone https://github.com/yourusername/Roll-a-Ball.git
 
 Open the project using Unity Hub and press **Play** to run the game.
 
----
 
 ## Learning Outcomes
 
@@ -79,7 +67,6 @@ This project helped me understand:
 - Scene management
 - Prefabs
 
----
 
 ## Future Improvements
 
@@ -90,7 +77,6 @@ This project helped me understand:
 - High score system
 - Improved visual effects
 
----
 
 ## Acknowledgements
 
