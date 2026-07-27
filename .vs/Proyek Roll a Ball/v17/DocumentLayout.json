@@ -1,0 +1,917 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|d:\\kuliah\\semester 3\\pmi\\proyek roll a ball\\assets\\scripts\\mainmenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mainmenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\EventSystem\\InputModules\\BaseInput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\EventSystem\\InputModules\\BaseInput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\assets\\scripts\\slowzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\slowzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\assets\\scripts\\deathzonechecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\deathzonechecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|d:\\kuliah\\semester 3\\pmi\\proyek roll a ball\\assets\\scripts\\setting\\ac_settingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\setting\\ac_settingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\assets\\scripts\\bounceonhit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bounceonhit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|d:\\kuliah\\semester 3\\pmi\\proyek roll a ball\\assets\\scripts\\powerup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\powerup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|d:\\kuliah\\semester 3\\pmi\\proyek roll a ball\\assets\\scripts\\setting\\ac_playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\setting\\ac_playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\assets\\scripts\\settingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\settingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|d:\\kuliah\\semester 3\\pmi\\proyek roll a ball\\assets\\scripts\\rotator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\rotator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|d:\\kuliah\\semester 3\\pmi\\proyek roll a ball\\assets\\scripts\\timercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\timercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|d:\\kuliah\\semester 3\\pmi\\proyek roll a ball\\assets\\scripts\\spawnmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawnmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\assets\\scripts\\skinmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\skinmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|d:\\kuliah\\semester 3\\pmi\\proyek roll a ball\\assets\\scripts\\rotator_mod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\rotator_mod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\assets\\scripts\\restartmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\restartmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|d:\\kuliah\\semester 3\\pmi\\proyek roll a ball\\assets\\scripts\\playerskinmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playerskinmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|d:\\kuliah\\semester 3\\pmi\\proyek roll a ball\\assets\\scripts\\playerdash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playerdash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|d:\\kuliah\\semester 3\\pmi\\proyek roll a ball\\assets\\scripts\\pausemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\pausemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|d:\\kuliah\\semester 3\\pmi\\proyek roll a ball\\assets\\scripts\\firedamage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\firedamage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\assets\\scripts\\movingplatform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\movingplatform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\assets\\scripts\\healthsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\healthsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|d:\\kuliah\\semester 3\\pmi\\proyek roll a ball\\assets\\scripts\\enemymovement_mod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemymovement_mod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|d:\\kuliah\\semester 3\\pmi\\proyek roll a ball\\assets\\scripts\\enemymovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemymovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\assets\\scripts\\doorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\doorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\assets\\scripts\\checkpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\checkpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|d:\\kuliah\\semester 3\\pmi\\proyek roll a ball\\assets\\scripts\\cameramanualmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cameramanualmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\assets\\scripts\\cameracontroller_mod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cameracontroller_mod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|d:\\kuliah\\semester 3\\pmi\\proyek roll a ball\\assets\\scripts\\cameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\assets\\scripts\\backsoundmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\backsoundmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\assets\\scripts\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|d:\\kuliah\\semester 3\\pmi\\proyek roll a ball\\assets\\scripts\\accessotherobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6A3171-7986-F4AF-6709-F7317C781F8A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\accessotherobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\MainMenuController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Modifikasi\\Scripts\\MainMenuController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Library\\PackageCache\\com.unity.textmeshpro@3.0.7\\Scripts\\Runtime\\TMPro_UGUI_Private.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.textmeshpro@3.0.7\\Scripts\\Runtime\\TMPro_UGUI_Private.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99EA7FEE-3A9D-05D6-27F0-34374BBAA27E}|Boxophobic.SkyboxCubemapExtended.Editor.csproj|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\assets\\boxophobic\\skybox cubemap extended\\core\\editor\\skyboxextendedshadergui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99EA7FEE-3A9D-05D6-27F0-34374BBAA27E}|Boxophobic.SkyboxCubemapExtended.Editor.csproj|solutionrelative:assets\\boxophobic\\skybox cubemap extended\\core\\editor\\skyboxextendedshadergui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\EnemyMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Modifikasi\\Scripts\\EnemyMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\PlayerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Modifikasi\\Scripts\\PlayerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\Rotator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Modifikasi\\Scripts\\Rotator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\AccessOtherObject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Modifikasi\\Scripts\\AccessOtherObject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\AudioManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Modifikasi\\Scripts\\AudioManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\CameraManualMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Modifikasi\\Scripts\\CameraManualMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\DoorController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Modifikasi\\Scripts\\DoorController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\FireDamage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Modifikasi\\Scripts\\FireDamage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\PlayerController_Modif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Modifikasi\\Scripts\\PlayerController_Modif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\PauseManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Modifikasi\\Scripts\\PauseManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\SpawnManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Modifikasi\\Scripts\\SpawnManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\RestartManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Modifikasi\\Scripts\\RestartManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\TimerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Modifikasi\\Scripts\\TimerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\EnemyMovement_Mod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Modifikasi\\Scripts\\EnemyMovement_Mod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\Rotator_Mod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Modifikasi\\Scripts\\Rotator_Mod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\CameraController_Mod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Modifikasi\\Scripts\\CameraController_Mod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\PowerUp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Modifikasi\\Scripts\\PowerUp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\assets\\scripts\\playercontroller_modif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assets\\scripts\\playercontroller_modif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BaseInput.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\EventSystem\\InputModules\\BaseInput.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\EventSystem\\InputModules\\BaseInput.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\EventSystem\\InputModules\\BaseInput.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\EventSystem\\InputModules\\BaseInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:45:13.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SlowZone.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\SlowZone.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SlowZone.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\SlowZone.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SlowZone.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T22:15:34.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AC_SettingController.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\Setting\\AC_SettingController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Setting\\AC_SettingController.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\Setting\\AC_SettingController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Setting\\AC_SettingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:16:28.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DeathZoneChecker.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\DeathZoneChecker.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DeathZoneChecker.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\DeathZoneChecker.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DeathZoneChecker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T11:43:59.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainMenuController.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\MainMenuController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MainMenuController.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\MainMenuController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MainMenuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:35:49.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BounceOnHit.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\BounceOnHit.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BounceOnHit.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\BounceOnHit.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BounceOnHit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T13:28:32.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PowerUp.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\PowerUp.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PowerUp.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\PowerUp.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PowerUp.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA1wCEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:36:35.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AC_PlayerController.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\Setting\\AC_PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Setting\\AC_PlayerController.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\Setting\\AC_PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Setting\\AC_PlayerController.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAAwBsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:23:03.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SettingManager.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\SettingManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SettingManager.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\SettingManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SettingManager.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:48:36.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Rotator.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\Rotator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Rotator.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\Rotator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Rotator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:36:55.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TimerController.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\TimerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TimerController.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\TimerController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\TimerController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:42:24.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SpawnManager.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\SpawnManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SpawnManager.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\SpawnManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SpawnManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:42:19.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SkinManager.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\SkinManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SkinManager.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\SkinManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SkinManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T06:39:02.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Rotator_Mod.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\Rotator_Mod.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Rotator_Mod.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\Rotator_Mod.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Rotator_Mod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:37:00.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PlayerSkinManager.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\PlayerSkinManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerSkinManager.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\PlayerSkinManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerSkinManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:36:30.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PlayerDash.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\PlayerDash.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerDash.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\PlayerDash.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerDash.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:36:21.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PauseManager.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\PauseManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PauseManager.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\PauseManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PauseManager.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:36:09.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FireDamage.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\FireDamage.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FireDamage.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\FireDamage.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FireDamage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:35:23.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RestartManager.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\RestartManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\RestartManager.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\RestartManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\RestartManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T22:33:06.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:03:48.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerController.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T16:42:32.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EnemyMovement_Mod.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\EnemyMovement_Mod.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyMovement_Mod.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\EnemyMovement_Mod.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemyMovement_Mod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:35:17.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MovingPlatform.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\MovingPlatform.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MovingPlatform.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\MovingPlatform.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MovingPlatform.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T12:27:22.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EnemyMovement.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\EnemyMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyMovement.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\EnemyMovement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemyMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:35:10.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HealthSystem.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\HealthSystem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\HealthSystem.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\HealthSystem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\HealthSystem.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwA4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T23:05:08.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CameraManualMovement.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\CameraManualMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CameraManualMovement.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\CameraManualMovement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CameraManualMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:34:33.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CameraController.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\CameraController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CameraController.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\CameraController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CameraController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:34:19.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Checkpoint.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\Checkpoint.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Checkpoint.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\Checkpoint.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Checkpoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T22:37:02.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DoorController.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\DoorController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DoorController.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\DoorController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DoorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:07:41.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "BacksoundManager.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\BacksoundManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BacksoundManager.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\BacksoundManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BacksoundManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T16:53:49.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AudioManager.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\AudioManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\AudioManager.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\AudioManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\AudioManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T16:35:13.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AccessOtherObject.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\AccessOtherObject.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\AccessOtherObject.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\AccessOtherObject.cs",
+              "RelativeToolTip": "Assets\\Scripts\\AccessOtherObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:33:48.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CameraController_Mod.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\CameraController_Mod.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CameraController_Mod.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\CameraController_Mod.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CameraController_Mod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:51:03.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "PlayerController_Modif.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\PlayerController_Modif.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerController_Modif.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Scripts\\PlayerController_Modif.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerController_Modif.cs",
+              "ViewState": "AgIAABMBAAAAAAAAAAAowDMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T16:21:55.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "TMPro_UGUI_Private.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Library\\PackageCache\\com.unity.textmeshpro@3.0.7\\Scripts\\Runtime\\TMPro_UGUI_Private.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.textmeshpro@3.0.7\\Scripts\\Runtime\\TMPro_UGUI_Private.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Library\\PackageCache\\com.unity.textmeshpro@3.0.7\\Scripts\\Runtime\\TMPro_UGUI_Private.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.textmeshpro@3.0.7\\Scripts\\Runtime\\TMPro_UGUI_Private.cs",
+              "ViewState": "AgIAAOgEAAAAAAAAAAAvwPkEAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T13:56:16.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SkyboxExtendedShaderGUI.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\BOXOPHOBIC\\Skybox Cubemap Extended\\Core\\Editor\\SkyboxExtendedShaderGUI.cs",
+              "RelativeDocumentMoniker": "Assets\\BOXOPHOBIC\\Skybox Cubemap Extended\\Core\\Editor\\SkyboxExtendedShaderGUI.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\BOXOPHOBIC\\Skybox Cubemap Extended\\Core\\Editor\\SkyboxExtendedShaderGUI.cs",
+              "RelativeToolTip": "Assets\\BOXOPHOBIC\\Skybox Cubemap Extended\\Core\\Editor\\SkyboxExtendedShaderGUI.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T10:56:28.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "PlayerController_Modif.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\PlayerController_Modif.cs",
+              "RelativeDocumentMoniker": "Assets\\Modifikasi\\Scripts\\PlayerController_Modif.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\PlayerController_Modif.cs",
+              "RelativeToolTip": "Assets\\Modifikasi\\Scripts\\PlayerController_Modif.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAkwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T11:10:53.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MainMenuController.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\MainMenuController.cs",
+              "RelativeDocumentMoniker": "Assets\\Modifikasi\\Scripts\\MainMenuController.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\MainMenuController.cs",
+              "RelativeToolTip": "Assets\\Modifikasi\\Scripts\\MainMenuController.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T16:38:15.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "PauseManager.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\PauseManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Modifikasi\\Scripts\\PauseManager.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\PauseManager.cs",
+              "RelativeToolTip": "Assets\\Modifikasi\\Scripts\\PauseManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T14:45:34.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "FireDamage.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\FireDamage.cs",
+              "RelativeDocumentMoniker": "Assets\\Modifikasi\\Scripts\\FireDamage.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\FireDamage.cs",
+              "RelativeToolTip": "Assets\\Modifikasi\\Scripts\\FireDamage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T09:58:49.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "SpawnManager.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\SpawnManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Modifikasi\\Scripts\\SpawnManager.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\SpawnManager.cs",
+              "RelativeToolTip": "Assets\\Modifikasi\\Scripts\\SpawnManager.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:53:20.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AccessOtherObject.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\AccessOtherObject.cs",
+              "RelativeDocumentMoniker": "Assets\\Modifikasi\\Scripts\\AccessOtherObject.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\AccessOtherObject.cs",
+              "RelativeToolTip": "Assets\\Modifikasi\\Scripts\\AccessOtherObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T05:32:17.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AudioManager.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\AudioManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Modifikasi\\Scripts\\AudioManager.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\AudioManager.cs",
+              "RelativeToolTip": "Assets\\Modifikasi\\Scripts\\AudioManager.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T08:24:30.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "RestartManager.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\RestartManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Modifikasi\\Scripts\\RestartManager.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\RestartManager.cs",
+              "RelativeToolTip": "Assets\\Modifikasi\\Scripts\\RestartManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T14:50:53.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "TimerController.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\TimerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Modifikasi\\Scripts\\TimerController.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\TimerController.cs",
+              "RelativeToolTip": "Assets\\Modifikasi\\Scripts\\TimerController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAwDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T15:50:21.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CameraManualMovement.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\CameraManualMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Modifikasi\\Scripts\\CameraManualMovement.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\CameraManualMovement.cs",
+              "RelativeToolTip": "Assets\\Modifikasi\\Scripts\\CameraManualMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T15:25:02.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "DoorController.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\DoorController.cs",
+              "RelativeDocumentMoniker": "Assets\\Modifikasi\\Scripts\\DoorController.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\DoorController.cs",
+              "RelativeToolTip": "Assets\\Modifikasi\\Scripts\\DoorController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T11:35:10.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "EnemyMovement_Mod.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\EnemyMovement_Mod.cs",
+              "RelativeDocumentMoniker": "Assets\\Modifikasi\\Scripts\\EnemyMovement_Mod.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\EnemyMovement_Mod.cs",
+              "RelativeToolTip": "Assets\\Modifikasi\\Scripts\\EnemyMovement_Mod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T10:37:01.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Rotator_Mod.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\Rotator_Mod.cs",
+              "RelativeDocumentMoniker": "Assets\\Modifikasi\\Scripts\\Rotator_Mod.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\Rotator_Mod.cs",
+              "RelativeToolTip": "Assets\\Modifikasi\\Scripts\\Rotator_Mod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T10:36:48.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "CameraController_Mod.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\CameraController_Mod.cs",
+              "RelativeDocumentMoniker": "Assets\\Modifikasi\\Scripts\\CameraController_Mod.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\CameraController_Mod.cs",
+              "RelativeToolTip": "Assets\\Modifikasi\\Scripts\\CameraController_Mod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T10:34:47.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "PowerUp.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\PowerUp.cs",
+              "RelativeDocumentMoniker": "Assets\\Modifikasi\\Scripts\\PowerUp.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\PowerUp.cs",
+              "RelativeToolTip": "Assets\\Modifikasi\\Scripts\\PowerUp.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwBkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T10:29:27.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Rotator.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\Rotator.cs",
+              "RelativeDocumentMoniker": "Assets\\Modifikasi\\Scripts\\Rotator.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\Rotator.cs",
+              "RelativeToolTip": "Assets\\Modifikasi\\Scripts\\Rotator.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T10:19:22.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Modifikasi\\Scripts\\PlayerController.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Modifikasi\\Scripts\\PlayerController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAqwGAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T10:19:18.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "EnemyMovement.cs",
+              "DocumentMoniker": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\EnemyMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Modifikasi\\Scripts\\EnemyMovement.cs",
+              "ToolTip": "D:\\Kuliah\\Semester 3\\PMI\\Proyek Roll a Ball\\Assets\\Modifikasi\\Scripts\\EnemyMovement.cs",
+              "RelativeToolTip": "Assets\\Modifikasi\\Scripts\\EnemyMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T10:19:13.431Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
